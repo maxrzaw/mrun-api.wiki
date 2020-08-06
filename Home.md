@@ -1,4 +1,4 @@
-Welcome to the MRun-Alpha wiki!
+Welcome to the MRun-API wiki!
 
 # API Endpoints
 ## Table of Contents
